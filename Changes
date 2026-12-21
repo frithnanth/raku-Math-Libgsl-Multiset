@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-Multiset
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.1.1  2024-02-05T11:34:15Z
     - Drop the obsolete .absolute call :-)
